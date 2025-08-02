@@ -1,4 +1,4 @@
 Covid Documents wiki
 - [Domains](domains.md)
-- [Pfizer Incl/Excl](pfizer-inc-exc.txt)
+- [Pfizer Inclusion/Exclusion](pfizer-inclusion-exclusion.txt)
 - [SQL](SQL.md)
