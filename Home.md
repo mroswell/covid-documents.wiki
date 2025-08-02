@@ -1,2 +1,2 @@
 Welcome to the covid-documents wiki
-[SQL](SQL)
+[SQL](SQL.md)
