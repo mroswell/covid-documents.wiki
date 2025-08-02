@@ -1,0 +1,7 @@
+```sql
+SELECT
+    USUBJID,
+    COALESCE(ETHNIC, 'Null') AS Ethnic
+FROM
+    `FDA-CBER-2022-1614-3825109-3825910_125752_S3_M5_mrna-1273-p301_S_dm`
+```
