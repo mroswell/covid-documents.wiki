@@ -1,3 +1,3 @@
 Covid Documents wiki
-  [SQL](SQL.md)
-  [Claude Convo]()
+- [Domains](domains.md)
+- [SQL](SQL.md)
