@@ -1,3 +1,4 @@
+```
 AE: Adverse Events;
 CE: Clinical Events;
 CM: Concomitant Medications;
@@ -49,3 +50,4 @@ TI: Trial Inclusion/Exclusion Criteria;
 TS: Trial Summary;
 TV: Trial Visits;
 VS: Vital Signs
+```
