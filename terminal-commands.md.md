@@ -1,7 +1,6 @@
 ```
-% find ./md-production-* -maxdepth 1 -type f 2>/dev/null | wc -l
-
-    3319
+% find . -maxdepth 1 -type d -name "md-production-*" -not -name "md-production-zips" -exec find {} -type f \; | wc -l
+    3296
 ```
 
 ```
