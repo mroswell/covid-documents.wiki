@@ -28,3 +28,78 @@ done
 ./md-production-120423/:       87 files
 ./md-production-zips/:       23 files
 ```
+
+```
+ % find .  -name "FDA-*.csv" -type f | \
+  sed 's/.*-\([^-]*\)\.csv$/\1/' | \
+  sort | \
+  uniq -c | \
+  awk '{printf "%-10s %d\n", $2, $1}'
+adae       4
+adc19ef    4
+adcevd     4
+adds       2
+adfacevd   4
+adlb       2
+admh       2
+adsl       6
+adsympt    4
+adva       4
+advs       2
+ae         6
+ce         6
+cm         6
+co         2
+dd         4
+di         4
+dm         6
+ds         6
+dv         6
+ec         6
+eg         2
+ex         6
+face       6
+faho       4
+ho         4
+ie         4
+is         8
+lb         6
+mb         6
+mh         6
+mo         4
+pe         4
+pr         4
+relrec     6
+rp         2
+se         6
+suppae     6
+suppce     4
+suppcm     6
+suppdm     6
+suppds     6
+suppdv     6
+suppec     6
+suppeg     2
+suppex     6
+suppface   6
+suppho     4
+suppie     4
+suppis     6
+supplb     6
+suppmb     4
+suppmh     4
+suppmo     4
+supppe     4
+supppr     4
+supprp     2
+suppvs     6
+suppxa     2
+sv         6
+ta         6
+te         6
+ti         6
+ts         6
+tv         6
+vs         6
+xa         2
+```
