@@ -15,6 +15,32 @@
 ./pd-eua-production-051925/FDA-CBER-2021-5683-1205789-1205883_27034_S1_M5_bnt162-01-A-define2-0-0.xsl
 ```
 
+```
+xsltproc ./pd-eua-production-051925/FDA-CBER-2021-5683-1205789-1205883_27034_S1_M5_bnt162-01-A-define2-0-0.xsl \
+         ./pd-eua-production-051925/FDA-CBER-2021-5683-1205683-1205788_27034_S1_M5_bnt162-01-A-define.xml \
+         > define/pfizer-eua-bnt162-01-A.html
+
+xsltproc ./pd-eua-production-051925/FDA-CBER-2021-5683-1206227-1206321_27034_S1_M5_bnt162-01-S-define2-0-0.xsl \
+         ./pd-eua-production-051925/FDA-CBER-2021-5683-1206106-1206226_27034_S1_M5_bnt162-01-S-define.xml \
+         > define/pfizer-eua-bnt162-01-S.html
+
+xsltproc ./pd-eua-production-051925/FDA-CBER-2021-5683-1231587-1231681_27034_S1_M5_c4591001-ia\ efficacy-A-define2-0-0.xsl \
+         ./pd-eua-production-051925/FDA-CBER-2021-5683-1231491-1231586_27034_S1_M5_c4591001-ia\ efficacy-A-define.xml \
+         > define/pfizer-eua-c4591001-ia-efficacy-A.html
+
+xsltproc ./pd-eua-production-051925/FDA-CBER-2021-5683-1241715-1241809_27034_S1_M5_c4591001-ia\ efficacy-S-define2-0-0.xsl \
+         ./pd-eua-production-051925/FDA-CBER-2021-5683-1241597-1241714_27034_S1_M5_c4591001-ia\ efficacy-S-define.xml \
+         > define/pfizer-eua-c4591001-ia-efficacy-S.html
+
+xsltproc ./pd-eua-production-051925/FDA-CBER-2021-5683-1496179-1496273_27034_S1_M5_c4591001-safety-fa-eff-A-define2-0-0.xsl \
+         ./pd-eua-production-051925/FDA-CBER-2021-5683-1496005-1496178_27034_S1_M5_c4591001-safety-fa-eff-A-define.xml \
+         > define/pfizer-eua-c4591001-safety-fa-eff-A.html
+
+xsltproc ./pd-eua-production-051925/FDA-CBER-2021-5683-1507034-1507128_27034_S1_M5_c4591001-safety-fa-eff-S-define2-0-0.xsl \
+         ./pd-eua-production-051925/FDA-CBER-2021-5683-1506920-1507033_27034_S1_M5_c4591001-safety-fa-eff-S-define.xml \
+         > define/pfizer-eua-c4591001-safety-fa-eff-S.html
+```
+
 #### Moderna Define-XML
 ```
 moderna %  % find . -name "*.xml" -o -name "*.xsl"
