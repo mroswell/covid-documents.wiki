@@ -1,5 +1,5 @@
 #### Pfizer Define-XML
-
+```
  % find . -name "*.xml" -o -name "*.xsl"
 ./pd-eua-production-051925/FDA-CBER-2021-5683-1496005-1496178_27034_S1_M5_c4591001-safety-fa-eff-A-define.xml
 ./pd-eua-production-051925/FDA-CBER-2021-5683-1231491-1231586_27034_S1_M5_c4591001-ia efficacy-A-define.xml
