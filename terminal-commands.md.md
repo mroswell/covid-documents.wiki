@@ -1,4 +1,10 @@
 ```
+% find ./md-production-* -maxdepth 1 -type f 2>/dev/null | wc -l
+
+    3319
+```
+
+```
 % for dir in ./md-production-*/; do
     [ -d "$dir" ] && echo "$dir: $(find "$dir" -maxdepth 1 -type f | wc -l) files"
 done
