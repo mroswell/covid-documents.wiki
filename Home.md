@@ -7,4 +7,4 @@ Covid Documents wiki
 - [Pfizer PARAMCD Documentation](paramcd_documentation.md)
 - [SQL](SQL.md)
 - [Terminal Commands](terminal-commands.md)
-- [Unzip](unzip.md)
+  - [Unzip](unzip.md)
