@@ -87,3 +87,58 @@ xsltproc ./md-production-050125/FDA-CBER-2022-1614-3820197-3820291_125752_S3_M5_
 xsltproc ./md-production-050125/FDA-CBER-2022-1614-3820765-3820859_125752_S3_M5_mrna-1273-p301_S_define1-0.xsl \
          ./md-production-060225/FDA-CBER-2022-1614-4174093-4174246_125752_S3_M5_mrna-1273-p301_S_define.xml \
          > FDA-CBER-2022-1614_mrna-1273-p301_S.html
+```
+#!/bin/bash
+
+set -e
+
+mkdir -p define
+
+# M4 files (pd-production-030123)
+xsltproc "./pd-production-030123/FDA-CBER-2021-5683-0768159-0768188_125742_S1_M4_38166_define2-0-0.xsl" \
+         "./pd-production-030123/FDA-CBER-2021-5683-0768093-0768158_125742_S1_M4_38166_define.xml" \
+         > define/pfizer-38166.html
+
+xsltproc "./pd-production-030123/FDA-CBER-2021-5683-0768063-0768092_125742_S1_M4_20gr142_define2-0-0.xsl" \
+         "./pd-production-030123/FDA-CBER-2021-5683-0767981-0768062_125742_S1_M4_20gr142_define.xml" \
+         > define/pfizer-20gr142.html
+
+# M5 files (pd-production-030122 and pd-production-050222)
+xsltproc "./pd-production-030122/FDA-CBER-2021-5683-0023455 to -0023486_125742_S1_M5_c4591001-A-define-2-0-0.xsl" \
+         "./pd-production-030122/FDA-CBER-2021-5683-0023150 to -0023454_125742_S1_M5_c4591001-A-define.xml" \
+         > define/pfizer-c4591001-A.html
+
+xsltproc "./pd-production-050222/FDA-CBER-2021-5683-0058459 to -0058478_125742_S1_M5_c4591001-A-Supp-define-2-0-0.xsl" \
+         "./pd-production-050222/FDA-CBER-2021-5683-0058316 to -0058458_125742_S1_M5_c4591001-A-Supp-define.xml" \
+         > define/pfizer-c4591001-A-supp.html
+
+xsltproc "./pd-production-050222/FDA-CBER-2021-5683-0058595 to -0058614_125742_S1_M5_c4591001-S-define-2-0-0.xsl" \
+         "./pd-production-050222/FDA-CBER-2021-5683-0058479 to -0058594_125742_S1_M5_c4591001-S-define.xml" \
+         > define/pfizer-c4591001-S.html
+
+xsltproc "./pd-production-050222/FDA-CBER-2021-5683-0058653 to -0058675_125742_S1_M5_c4591001-S-Supp-define-2-0-0.xsl" \
+         "./pd-production-050222/FDA-CBER-2021-5683-0058615 to -0058652_125742_S1_M5_c4591001-S-Supp-define.xml" \
+         > define/pfizer-c4591001-S-supp.html
+
+xsltproc "./pd-production-050222/FDA-CBER-2021-5683-0058795 to -0058828_125742_S1_M5_bnt162-01-A-define-2-0-0.xsl" \
+         "./pd-production-050222/FDA-CBER-2021-5683-0058676 to -0058794_125742_S1_M5_bnt162-01-A-define.xml" \
+         > define/pfizer-bnt162-01-A.html
+
+xsltproc "./pd-production-050222/FDA-CBER-2021-5683-0058955 to -0058999_125742_S1_M5_bnt162-01-S-define-2-0-0.xsl" \
+         "./pd-production-050222/FDA-CBER-2021-5683-0058829 to -0058954_125742_S1_M5_bnt162-01-S-define.xml" \
+         > define/pfizer-bnt162-01-S.html
+
+# M5 files (pd-production-090123)
+xsltproc "./pd-production-090123/FDA-CBER-2021-5683-1072081-1072125_125742_S6_M5_define2-0-0.xsl" \
+         "./pd-production-090123/FDA-CBER-2021-5683-1071996-1072061_125742_S6_M5_define.xml" \
+         > define/pfizer-s6-define.html
+
+xsltproc "./pd-production-090123/FDA-CBER-2021-5683-1072126-1072170_125742_S6_M5_define2-0-0-2.xsl" \
+         "./pd-production-090123/FDA-CBER-2021-5683-1072062-1072080_125742_S6_M5_define-1.xml" \
+         > define/pfizer-s6-define-1.html
+
+echo "All transformations completed successfully."
+
+```
+
+
