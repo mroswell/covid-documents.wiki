@@ -8,4 +8,5 @@ Covid Documents wiki
 - [Terminal Commands](terminal-commands.md)
   - [Define-XML](Define-XML.md)
   - [Unzip](unzip.md)
+- [Trial Sites](trial-sites.txt)
 - [Vaccine Candidates](vaccine-candidates.md)
