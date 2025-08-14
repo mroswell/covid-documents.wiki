@@ -1,4 +1,5 @@
 Covid Documents wiki
+- [Data](Data)
 - [Domains](domains.txt)
 - [FOIA Exemptions](FOIA_exemptions.md)
 - [Modules](modules.md)
